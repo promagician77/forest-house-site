@@ -1,0 +1,403 @@
+{
+  "generated": "2026-11-18T21:01:38.438Z",
+  "checked": "2026-11-18",
+  "tests": {
+    "total": 35,
+    "pass": 35,
+    "fail": 0
+  },
+  "mutation": {
+    "mutants": 26,
+    "caught": 26,
+    "labels": [
+      {
+        "label": "doubled quotes inside a field dropped",
+        "caught": true
+      },
+      {
+        "label": "line breaks written unquoted",
+        "caught": true
+      },
+      {
+        "label": "byte-order mark left in the first header",
+        "caught": true
+      },
+      {
+        "label": "names up to 100 characters let through",
+        "caught": true
+      },
+      {
+        "label": "more than 15 images let through",
+        "caught": true
+      },
+      {
+        "label": "files not split at 5,000 rows",
+        "caught": true
+      },
+      {
+        "label": "prices over 9 digits let through",
+        "caught": true
+      },
+      {
+        "label": "space after the image separator",
+        "caught": true
+      },
+      {
+        "label": "duplicate SKUs imported",
+        "caught": true
+      },
+      {
+        "label": "over-long SKUs imported",
+        "caught": true
+      },
+      {
+        "label": "\"All products\" written as a collection",
+        "caught": true
+      },
+      {
+        "label": "suggested retail ignored",
+        "caught": true
+      },
+      {
+        "label": "products sold at wholesale cost",
+        "caught": true
+      },
+      {
+        "label": ".webp images sent to Wix",
+        "caught": true
+      },
+      {
+        "label": "file names sent as image URLs",
+        "caught": true
+      },
+      {
+        "label": "ISBN-13 weights swapped",
+        "caught": true
+      },
+      {
+        "label": "scripts left in descriptions",
+        "caught": true
+      },
+      {
+        "label": "sold-out items shown in stock",
+        "caught": true
+      },
+      {
+        "label": "ounces read as pounds",
+        "caught": true
+      },
+      {
+        "label": "names cut mid-word",
+        "caught": true
+      },
+      {
+        "label": "full name lost when shortened",
+        "caught": true
+      },
+      {
+        "label": "two products share a handle",
+        "caught": true
+      },
+      {
+        "label": "passed dates not flagged",
+        "caught": true
+      },
+      {
+        "label": "interview prices published as structured data",
+        "caught": true
+      },
+      {
+        "label": "equal prices flagged as different",
+        "caught": true
+      },
+      {
+        "label": "journey skips the arrival",
+        "caught": true
+      }
+    ]
+  },
+  "siteQa": {
+    "passed": 39,
+    "total": 39,
+    "axeViolations": 0
+  },
+  "jsonld": {
+    "drafts": 15,
+    "types": [
+      "EducationalOrganization",
+      "Person",
+      "Course",
+      "Service",
+      "PodcastSeries",
+      "WebPage",
+      "FAQPage"
+    ],
+    "pass": true,
+    "planted": [
+      {
+        "label": "misspelled property (nmae)",
+        "rejected": true
+      },
+      {
+        "label": "property that a Course does not have (priceRange)",
+        "rejected": true
+      },
+      {
+        "label": "misspelled type inside an offer (Ofer)",
+        "rejected": true
+      },
+      {
+        "label": "price given as true/false",
+        "rejected": true
+      }
+    ],
+    "tsc": "Version 7.0.2"
+  },
+  "large": {
+    "inputRows": 12345,
+    "written": 12120,
+    "skipped": 225,
+    "files": [
+      {
+        "name": "wix-products-part-1.csv",
+        "rows": 5000,
+        "bytes": 1676001
+      },
+      {
+        "name": "wix-products-part-2.csv",
+        "rows": 5000,
+        "bytes": 1669860
+      },
+      {
+        "name": "wix-products-part-3.csv",
+        "rows": 2120,
+        "bytes": 717716
+      }
+    ],
+    "ms": 305,
+    "reparsed": 12120,
+    "rowProblems": 0,
+    "injected": {
+      "longName": 606,
+      "webp": 622,
+      "manyImages": 266,
+      "noPrice": 108,
+      "dupSku": 119,
+      "ounces": 628,
+      "script": 244,
+      "zeroQty": 1240,
+      "noRetail": 611
+    },
+    "counts": {
+      "image-format": 609,
+      "priced-by-markup": 606,
+      "name-shortened": 599,
+      "html-cleaned": 239,
+      "no-price": 108,
+      "images-capped": 263,
+      "weight-converted": 614,
+      "duplicate-sku": 117
+    },
+    "maxRowsPerFile": 5000,
+    "expected": {
+      "duplicates": 117,
+      "noPrice": 108
+    },
+    "duplicatesCaught": true,
+    "noPriceCaught": true,
+    "writtenAsExpected": true
+  },
+  "roundTrip": {
+    "rows": 2000,
+    "identical": 2000
+  },
+  "sample": {
+    "inputRows": 14,
+    "written": 12,
+    "skipped": 2,
+    "counts": {
+      "priced-by-markup": 1,
+      "image-format": 1,
+      "sku-characters": 6,
+      "html-cleaned": 1,
+      "name-shortened": 1,
+      "isbn-checksum": 1,
+      "retail-below-cost": 1,
+      "no-price": 1,
+      "duplicate-sku": 1,
+      "image-not-url": 1,
+      "no-images": 2,
+      "weight-converted": 1,
+      "images-capped": 1,
+      "no-sku": 1
+    }
+  },
+  "review": [
+    {
+      "id": "school-of-light",
+      "name": "The School of Light",
+      "notes": [
+        {
+          "code": "date-passed",
+          "text": "The home page still says \"Opening October 31, 2026, as a Founding Year\"."
+        }
+      ]
+    },
+    {
+      "id": "seminary",
+      "name": "Yellow Envelope Seminary",
+      "notes": [
+        {
+          "code": "date-passed",
+          "text": "The home page still says \"Opening October 31, 2026, as a Founding Year\"."
+        }
+      ]
+    },
+    {
+      "id": "sovereign-signal",
+      "name": "The Sovereign Signal Framework",
+      "notes": [
+        {
+          "code": "date-passed",
+          "text": "The home page still says \"Opening October 31, 2026, as a Founding Year\"."
+        }
+      ]
+    },
+    {
+      "id": "thirteen-moons",
+      "name": "13 Moons of Remembrance",
+      "notes": [
+        {
+          "code": "date-passed",
+          "text": "The home page still says \"Opening October 31, 2026, as a Founding Year\"."
+        }
+      ]
+    },
+    {
+      "id": "soulmirror",
+      "name": "SoulMirror Guidance",
+      "notes": [
+        {
+          "code": "price-differs",
+          "text": "The About page lists $296 for \"First Reflection, 60 minutes\"; The VoyageOhio interview (May 14, 2026) lists $111 for \"Welcome session, 45 minutes\"."
+        },
+        {
+          "code": "price-differs",
+          "text": "The About page lists $444 for \"Deep Reflection, 90 minutes\"; The VoyageOhio interview (May 14, 2026) lists $222 for \"Session, 90 minutes\"."
+        },
+        {
+          "code": "no-price-on-home",
+          "text": "No price on the home page."
+        }
+      ]
+    },
+    {
+      "id": "immersion",
+      "name": "Living Earth Remembrance Immersion",
+      "notes": [
+        {
+          "code": "price-differs",
+          "text": "The About page lists $1,111 for \"The immersion\"; The VoyageOhio interview (May 14, 2026) lists $333 for \"The immersion\"."
+        },
+        {
+          "code": "many-names",
+          "text": "Appears under 3 names on the home page: Living Earth Immersion, Living Earth Remembrance Immersion, Living Earth Remembrance Immersions."
+        },
+        {
+          "code": "no-price-on-home",
+          "text": "No price on the home page."
+        }
+      ]
+    }
+  ],
+  "limits": {
+    "name": 80,
+    "description": 8000,
+    "images": 15,
+    "sku": 40,
+    "ribbon": 20,
+    "infoTitle": 50,
+    "infoDescription": 8000,
+    "digits": 9,
+    "rowsPerFile": 5000
+  },
+  "messages": {
+    "no-name": [
+      "error",
+      "No product name, so the row was left out."
+    ],
+    "no-price": [
+      "error",
+      "No usable price (retail or wholesale), so the row was left out."
+    ],
+    "price-too-long": [
+      "error",
+      "Price has more than 9 digits, which Wix rejects; the row was left out."
+    ],
+    "sku-too-long": [
+      "error",
+      "SKU is longer than 40 characters, which Wix rejects; the row was left out so orders still match the supplier."
+    ],
+    "duplicate-sku": [
+      "error",
+      "Same SKU as an earlier row; Wix needs SKUs to be unique, so this copy was left out."
+    ],
+    "name-shortened": [
+      "fix",
+      "Name was longer than 80 characters: shortened at a word, full name kept at the top of the description."
+    ],
+    "description-shortened": [
+      "fix",
+      "Description was longer than 8,000 characters: shortened at a sentence."
+    ],
+    "html-cleaned": [
+      "fix",
+      "Description had scripts, frames or click handlers: removed, the text kept."
+    ],
+    "images-capped": [
+      "fix",
+      "More than 15 images: the first 15 were kept, the rest left out."
+    ],
+    "image-format": [
+      "fix",
+      "Image was not .jpg, .png or .gif (the formats Wix imports): left out."
+    ],
+    "image-not-url": [
+      "warn",
+      "Image was a file name, not a web address: Wix imports images only from URLs, so it needs uploading."
+    ],
+    "no-images": [
+      "warn",
+      "No usable image: the product imports without a picture."
+    ],
+    "no-sku": [
+      "warn",
+      "No SKU: the product imports, but supplier orders cannot be matched to it automatically."
+    ],
+    "sku-characters": [
+      "warn",
+      "SKU has characters other than letters and digits; Wix's guide asks for letters or digits, so check it on the first test import."
+    ],
+    "isbn-checksum": [
+      "warn",
+      "ISBN check digit does not add up: check it against the book."
+    ],
+    "priced-by-markup": [
+      "note",
+      "No retail price in the file: price set from wholesale x markup."
+    ],
+    "retail-below-cost": [
+      "warn",
+      "Retail price is below wholesale cost."
+    ],
+    "weight-converted": [
+      "fix",
+      "Weight was in ounces, grams or kilograms: converted to pounds."
+    ],
+    "weight-unreadable": [
+      "warn",
+      "Weight was not a number: left blank, so weight-based shipping cannot use it."
+    ]
+  },
+  "llmsLines": 28
+}

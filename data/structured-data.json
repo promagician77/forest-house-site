@@ -1,0 +1,413 @@
+[
+  {
+    "id": "organization",
+    "type": "EducationalOrganization",
+    "data": {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "@id": "https://foresttherapeutics.us/#organization",
+      "name": "Forest Therapeutics",
+      "legalName": "Forest Therapeutics LLC",
+      "url": "https://foresttherapeutics.us/",
+      "email": "connect@foresttherapeutics.us",
+      "founder": {
+        "@id": "https://foresttherapeutics.us/teluan-veyar#person"
+      },
+      "subOrganization": [
+        {
+          "@id": "https://foresttherapeutics.us/the-school-of-light#school"
+        },
+        {
+          "@id": "https://foresttherapeutics.us/yellow-envelope-seminary#school"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/foresttherapeutics",
+        "https://www.tiktok.com/@foresttherapeutics",
+        "https://www.youtube.com/@ForestTherapeutics"
+      ],
+      "knowsAbout": [
+        "Forest therapy",
+        "Embodiment",
+        "Earth-based spirituality",
+        "Eco-Christed Living",
+        "Christ Consciousness"
+      ]
+    }
+  },
+  {
+    "id": "person",
+    "type": "Person",
+    "data": {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": "https://foresttherapeutics.us/teluan-veyar#person",
+      "name": "Telu’an Veyar",
+      "jobTitle": "Founder",
+      "url": "https://foresttherapeutics.us/teluan-veyar",
+      "worksFor": {
+        "@id": "https://foresttherapeutics.us/#organization"
+      }
+    }
+  },
+  {
+    "id": "school-of-light",
+    "type": "EducationalOrganization",
+    "data": {
+      "@context": "https://schema.org",
+      "name": "The School of Light",
+      "description": "A digital university of Eco-Christed Living, with courses and a membership community.",
+      "url": "https://foresttherapeutics.us/the-school-of-light",
+      "@type": "EducationalOrganization",
+      "@id": "https://foresttherapeutics.us/the-school-of-light#school",
+      "parentOrganization": {
+        "@id": "https://foresttherapeutics.us/#organization"
+      },
+      "founder": {
+        "@id": "https://foresttherapeutics.us/teluan-veyar#person"
+      }
+    }
+  },
+  {
+    "id": "seminary",
+    "type": "EducationalOrganization",
+    "data": {
+      "@context": "https://schema.org",
+      "name": "Yellow Envelope Seminary",
+      "description": "A correspondence mystery school: initiatory lessons arrive by post, a goldenrod envelope at a time.",
+      "url": "https://foresttherapeutics.us/yellow-envelope-seminary",
+      "@type": "EducationalOrganization",
+      "@id": "https://foresttherapeutics.us/yellow-envelope-seminary#school",
+      "parentOrganization": {
+        "@id": "https://foresttherapeutics.us/#organization"
+      },
+      "founder": {
+        "@id": "https://foresttherapeutics.us/teluan-veyar#person"
+      }
+    }
+  },
+  {
+    "id": "sovereign-signal",
+    "type": "Course",
+    "data": {
+      "@context": "https://schema.org",
+      "name": "The Sovereign Signal Framework",
+      "description": "A strand of the School of Light that explores AI as a tool for self-discovery.",
+      "url": "https://foresttherapeutics.us/courses/sovereign-signal-framework",
+      "@type": "Course",
+      "provider": {
+        "@id": "https://foresttherapeutics.us/the-school-of-light#school"
+      },
+      "inLanguage": "en",
+      "hasCourseInstance": [
+        {
+          "@type": "CourseInstance",
+          "courseMode": "online",
+          "instructor": {
+            "@id": "https://foresttherapeutics.us/teluan-veyar#person"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "living-signal",
+    "type": "Course",
+    "data": {
+      "@context": "https://schema.org",
+      "name": "The Living Signal",
+      "description": "A School of Light course, opening winter 2026.",
+      "url": "https://foresttherapeutics.us/courses/the-living-signal",
+      "@type": "Course",
+      "provider": {
+        "@id": "https://foresttherapeutics.us/the-school-of-light#school"
+      },
+      "inLanguage": "en",
+      "hasCourseInstance": [
+        {
+          "@type": "CourseInstance",
+          "courseMode": "online",
+          "instructor": {
+            "@id": "https://foresttherapeutics.us/teluan-veyar#person"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "thirteen-moons",
+    "type": "Course",
+    "data": {
+      "@context": "https://schema.org",
+      "name": "13 Moons of Remembrance",
+      "description": "A School of Light course; the first card, the Fool, is free to begin with.",
+      "url": "https://foresttherapeutics.us/courses/13-moons-of-remembrance",
+      "@type": "Course",
+      "provider": {
+        "@id": "https://foresttherapeutics.us/the-school-of-light#school"
+      },
+      "inLanguage": "en",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "First card (the Fool)",
+          "price": "0.00",
+          "priceCurrency": "USD",
+          "url": "https://foresttherapeutics.us/courses/13-moons-of-remembrance"
+        }
+      ],
+      "hasCourseInstance": [
+        {
+          "@type": "CourseInstance",
+          "courseMode": "online",
+          "instructor": {
+            "@id": "https://foresttherapeutics.us/teluan-veyar#person"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "eco-christed-intro",
+    "type": "Course",
+    "data": {
+      "@context": "https://schema.org",
+      "name": "What Is Eco-Christed Living?",
+      "description": "A free three-lesson introduction to Eco-Christed Living.",
+      "url": "https://foresttherapeutics.us/eco-christed-living",
+      "@type": "Course",
+      "provider": {
+        "@id": "https://foresttherapeutics.us/the-school-of-light#school"
+      },
+      "inLanguage": "en",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Three lessons",
+          "price": "0.00",
+          "priceCurrency": "USD",
+          "url": "https://foresttherapeutics.us/eco-christed-living"
+        }
+      ],
+      "hasCourseInstance": [
+        {
+          "@type": "CourseInstance",
+          "courseMode": "online",
+          "instructor": {
+            "@id": "https://foresttherapeutics.us/teluan-veyar#person"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "soulmirror",
+    "type": "Service",
+    "data": {
+      "@context": "https://schema.org",
+      "name": "SoulMirror Guidance",
+      "description": "Private guidance sessions, from a first reflection to a six-session path.",
+      "url": "https://foresttherapeutics.us/soulmirror-guidance",
+      "@type": "Service",
+      "provider": {
+        "@id": "https://foresttherapeutics.us/#organization"
+      },
+      "areaServed": "Worldwide",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "First Reflection, 60 minutes",
+          "price": "296.00",
+          "priceCurrency": "USD",
+          "url": "https://foresttherapeutics.us/soulmirror-guidance"
+        },
+        {
+          "@type": "Offer",
+          "name": "Deep Reflection, 90 minutes",
+          "price": "444.00",
+          "priceCurrency": "USD",
+          "url": "https://foresttherapeutics.us/soulmirror-guidance"
+        },
+        {
+          "@type": "Offer",
+          "name": "The Threshold, 3 sessions",
+          "price": "1332.00",
+          "priceCurrency": "USD",
+          "url": "https://foresttherapeutics.us/soulmirror-guidance"
+        },
+        {
+          "@type": "Offer",
+          "name": "The SoulMirror Embodiment Path, 6 sessions",
+          "price": "1776.00",
+          "priceCurrency": "USD",
+          "url": "https://foresttherapeutics.us/soulmirror-guidance"
+        }
+      ]
+    }
+  },
+  {
+    "id": "immersion",
+    "type": "Service",
+    "data": {
+      "@context": "https://schema.org",
+      "name": "Living Earth Remembrance Immersion",
+      "description": "A nature-based remembrance immersion with the living Earth.",
+      "url": "https://foresttherapeutics.us/living-earth-immersion",
+      "@type": "Service",
+      "provider": {
+        "@id": "https://foresttherapeutics.us/#organization"
+      },
+      "areaServed": "Worldwide",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "The immersion",
+          "price": "1111.00",
+          "priceCurrency": "USD",
+          "url": "https://foresttherapeutics.us/living-earth-immersion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "connection-call",
+    "type": "Service",
+    "data": {
+      "@context": "https://schema.org",
+      "name": "Free Soul Connection Call",
+      "description": "A free first call.",
+      "url": "https://foresttherapeutics.us/free-soul-connection-call",
+      "@type": "Service",
+      "provider": {
+        "@id": "https://foresttherapeutics.us/#organization"
+      },
+      "areaServed": "Worldwide",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "The call",
+          "price": "0.00",
+          "priceCurrency": "USD",
+          "url": "https://foresttherapeutics.us/free-soul-connection-call"
+        }
+      ]
+    }
+  },
+  {
+    "id": "podcast",
+    "type": "PodcastSeries",
+    "data": {
+      "@context": "https://schema.org",
+      "name": "A Circle of Light: Voices of the New Earth",
+      "description": "Conversations from the New Earth, with new episodes on several platforms.",
+      "url": "https://foresttherapeutics.us/a-circle-of-light-podcast",
+      "@type": "PodcastSeries",
+      "author": {
+        "@id": "https://foresttherapeutics.us/teluan-veyar#person"
+      },
+      "publisher": {
+        "@id": "https://foresttherapeutics.us/#organization"
+      }
+    }
+  },
+  {
+    "id": "circle",
+    "type": "Service",
+    "data": {
+      "@context": "https://schema.org",
+      "name": "The Circle of Light",
+      "description": "A free circle to join, with a supported membership for those who want to give.",
+      "url": "https://foresttherapeutics.us/the-circle-of-light",
+      "@type": "Service",
+      "serviceType": "Membership community",
+      "provider": {
+        "@id": "https://foresttherapeutics.us/#organization"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Entry",
+          "price": "0.00",
+          "priceCurrency": "USD",
+          "url": "https://foresttherapeutics.us/the-circle-of-light"
+        },
+        {
+          "@type": "Offer",
+          "name": "Supported membership, per month",
+          "price": "7.00",
+          "priceCurrency": "USD",
+          "url": "https://foresttherapeutics.us/the-circle-of-light"
+        }
+      ]
+    }
+  },
+  {
+    "id": "scholarship",
+    "type": "WebPage",
+    "data": {
+      "@context": "https://schema.org",
+      "name": "Living Root Scholarship",
+      "description": "Help for those who cannot afford a service or course, funded by gifts of any size to the Living Root Fund.",
+      "url": "https://foresttherapeutics.us/living-root-scholarship",
+      "@type": "WebPage",
+      "about": {
+        "@type": "Thing",
+        "name": "Scholarship"
+      },
+      "publisher": {
+        "@id": "https://foresttherapeutics.us/#organization"
+      }
+    }
+  },
+  {
+    "id": "faq",
+    "type": "FAQPage",
+    "data": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "url": "https://foresttherapeutics.us/questions",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is this a religion?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Christ Consciousness is held here as a living frequency within each person, not as a religious belief."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where do my courses happen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each course is described on this site. The coursework, your progress and your certificates are in SkillSpring, and live community classes are in WithMe."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I return something I bought?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sales are final, except physical shop items such as incense, oils, statues and books, which can be returned within 7 days. The Terms and Conditions give the details."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I need to cancel an in-person session?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In-person sessions need 48 hours’ notice to cancel. The Terms and Conditions give the details."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there help if I cannot afford a session or course?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The Living Root Scholarship offers financial help, funded by gifts of any size to the Living Root Fund."
+          }
+        }
+      ]
+    }
+  }
+]

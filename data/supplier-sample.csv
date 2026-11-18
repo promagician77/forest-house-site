@@ -1,0 +1,15 @@
+Item #,Title,Long Description,Wholesale,MSRP,Image 1,Image 2,Category,Weight (lbs),Qty Available,ISBN,UPC,Manufacturer
+SMG104,"White Sage Smudge Bundle, 4 inch",<p>Hand-tied bundle of white sage for clearing and ceremony.</p>,3.10,7.95,https://example.com/sample-images/smg104.jpg,https://example.com/sample-images/smg104-b.jpg,Smudging > Sage,0.12,48,,,
+IFRK1OZ,"Frankincense Resin, 1 oz",Resin tears for charcoal burning.,2.40,,https://example.com/sample-images/ifrk1oz.webp,https://example.com/sample-images/ifrk1oz.png,Incense > Resins,0.1,120,,,
+ABA-LG,"Abalone Shell, Large",Natural abalone shell for holding smudge.,5.75,13.50,https://example.com/sample-images/aba-lg.jpg,,Smudging,0.6,0,,,
+STN-AMT,Amethyst Tumbled Stone,A quiet stone for the altar. <script>track()</script>Each stone varies.,0.55,1.95,https://example.com/sample-images/amethyst.jpg,,Stones,0.02,300,,,
+BK2041,"A Field Guide to Woodland Herbs and the Quiet Remedies of the Old Forest Floor, Revised and Expanded Edition (sample title)",A sample book listing used to test long names.,9.00,18.99,https://example.com/sample-images/bk2041.jpg,,Books,1.2,12,9780306406157,,
+BK2042,Second Sample Book,Book with a mistyped ISBN.,7.00,14.99,https://example.com/sample-images/bk2042.jpg,,Books,0.9,6,9780306406158,,
+CND-GLD,Goldenrod Beeswax Candle,Hand-poured candle.,4.20,3.99,https://example.com/sample-images/cnd-gld.jpg,,Candles,0.4,22,,012345678905,Sample Chandlery
+OIL-LAV,"Lavender Essential Oil, 15 ml",Steam-distilled lavender.,,,https://example.com/sample-images/oil-lav.jpg,,Oils,0.1,40,,,
+SMG104,"White Sage Smudge Bundle, 4 inch (duplicate row)",Same SKU again.,3.10,7.95,https://example.com/sample-images/smg104.jpg,,Smudging,0.12,48,,,
+TRT-RWS,"Tarot Cloth, Moon Phases",Altar cloth.,6.00,15.00,trt-rws.jpg,,Altar,about 2 oz,10,,,
+MYR1OZ,"Myrrh Resin, 1 oz",Resin tears.,2.90,6.95,https://example.com/sample-images/myrrh-0.jpg;https://example.com/sample-images/myrrh-1.jpg;https://example.com/sample-images/myrrh-2.jpg;https://example.com/sample-images/myrrh-3.jpg;https://example.com/sample-images/myrrh-4.jpg;https://example.com/sample-images/myrrh-5.jpg;https://example.com/sample-images/myrrh-6.jpg;https://example.com/sample-images/myrrh-7.jpg;https://example.com/sample-images/myrrh-8.jpg;https://example.com/sample-images/myrrh-9.jpg;https://example.com/sample-images/myrrh-10.jpg;https://example.com/sample-images/myrrh-11.jpg;https://example.com/sample-images/myrrh-12.jpg;https://example.com/sample-images/myrrh-13.jpg;https://example.com/sample-images/myrrh-14.jpg;https://example.com/sample-images/myrrh-15.jpg;https://example.com/sample-images/myrrh-16.jpg,,Incense > Resins,0.1,64,,,
+,Unlabelled Feather,A feather with no item number.,1.00,2.50,https://example.com/sample-images/feather.jpg,,Altar,0.01,15,,,
+BELL-BR,Brass Altar Bell,Small brass bell.,8.40,19.95,,,Altar,0.3,9,,,
+DL-ECL1,What Is Eco-Christed Living? Lesson Pack (PDF),"Downloadable lessons, priced as All products test.",,22.00,https://example.com/sample-images/dl-ecl1.png,,All products; Downloads,,,,,

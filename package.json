@@ -1,0 +1,9 @@
+{
+  "name": "forest-house-plan",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static plan site for the Forest Therapeutics rebuild on Wix. No build step.",
+  "scripts": {
+    "start": "node init && npx --yes serve . -l 4178"
+  }
+}

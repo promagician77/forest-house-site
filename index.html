@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The new Forest Therapeutics house, drawn before it is built</title>
+<meta name="description" content="A working plan for rebuilding ForestTherapeutics.us on Wix: rooms, the first five minutes, the menu, the knowledge catalog and an AzureGreen-to-Wix product import.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/im-fell-english-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/alegreya-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#rooms">Skip to the plan</a>
+<header class="top">
+  <div class="wrap top-in">
+    <p class="mark"><svg aria-hidden="true" viewBox="0 0 40 48" width="28" height="34"><path d="M20 2 L6 26 H14 L4 42 H36 L26 26 H34 Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M20 10 V46 M14 20 L20 24 L26 20 M11 32 L20 37 L29 32" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Forest Therapeutics<br><em>the new house</em></span></p>
+    <nav aria-label="On this page">
+      <ul>
+        <li><a href="#rooms">The rooms</a></li>
+        <li><a href="#five-minutes">Five minutes</a></li>
+        <li><a href="#menu">The menu</a></li>
+        <li><a href="#mend">To mend</a></li>
+        <li><a href="#catalog">Catalog</a></li>
+        <li><a href="#shop-import">Shop import</a></li>
+        <li><a href="#phases">Phases</a></li>
+        <li><a href="#measured">Measured</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap" aria-labelledby="hero-title">
+    <h1 id="hero-title">The house, drawn before it is built</h1>
+    <p class="lede">A working plan for moving ForestTherapeutics.us to Wix. Every room stands on a native Wix feature you can rearrange yourself, and two garden paths lead to the houses that already exist: WithMe and SkillSpring.</p>
+    <p class="hero-proof" id="hero-proof">Drafted from your public pages on November 18, 2026.</p>
+  </section>
+
+  <section id="rooms" class="wrap" aria-labelledby="rooms-title">
+    <h2 id="rooms-title">Walk through the rooms</h2>
+    <p class="intro">Choose a room to see what lives there, which Wix feature holds it up, and the furniture that stays yours to move.</p>
+    <div class="grounds">
+      <div class="house" id="house" role="group" aria-label="Rooms of the public house">
+        <!-- rooms rendered by app.mjs -->
+      </div>
+      <div class="outbuildings" id="outbuildings"></div>
+      <p class="road">Visitors arrive here, from search, AI answers, the podcast and the TV channel.</p>
+    </div>
+    <article class="room-panel" id="room-panel" aria-live="polite"></article>
+  </section>
+
+  <section id="five-minutes" class="band" aria-labelledby="five-title">
+    <div class="wrap">
+      <h2 id="five-title">The first five minutes</h2>
+      <p class="intro">You asked that someone who spends five minutes here feels safe, grounded, remembered, and connected to something larger than themselves. This is the path that is built to carry those four feelings, in order.</p>
+      <div class="feelings" id="feelings" aria-hidden="true"></div>
+      <fieldset class="paths">
+        <legend>After the first two minutes, the visitor chooses</legend>
+        <div id="path-choices"></div>
+      </fieldset>
+      <ol class="journey" id="journey"></ol>
+    </div>
+  </section>
+
+  <section id="menu" class="wrap" aria-labelledby="menu-title">
+    <h2 id="menu-title">The menu</h2>
+    <p class="intro" id="menu-intro"></p>
+    <div class="menu-bar" id="menu-bar"></div>
+    <details class="aside">
+      <summary>The menu as it stands today</summary>
+      <ul class="current-menu" id="current-menu"></ul>
+    </details>
+  </section>
+
+  <section id="mend" class="band soft" aria-labelledby="mend-title">
+    <div class="wrap">
+      <h2 id="mend-title">Small things the move will mend</h2>
+      <p class="intro">Read on your public pages on November 18, 2026. None of these is a failing of the work; they are the loose threads a new house ties off.</p>
+      <ul class="mend" id="mend-list"></ul>
+    </div>
+  </section>
+
+  <section id="catalog" class="wrap" aria-labelledby="catalog-title">
+    <h2 id="catalog-title">The knowledge catalog, first draft</h2>
+    <p class="intro">Each offering as your public pages describe it today, with what disagrees and the structured data that tells AI tools what it is. Every summary is a placeholder for your own words; prices are only those already published, and the ones that differ are marked for you to settle.</p>
+    <ul class="catalog" id="catalog-list"></ul>
+    <h3>Questions, answered once and reused everywhere</h3>
+    <dl class="faq" id="faq"></dl>
+    <details class="aside">
+      <summary>The llms.txt draft</summary>
+      <p>Wix writes an llms.txt file for some sites and lets you edit it under SEO &amp; GEO. This is the version I would paste in, built from the catalog above.</p>
+      <pre id="llms" tabindex="0"></pre>
+      <p><a href="data/llms-draft.txt" download>Download llms-draft.txt</a></p>
+    </details>
+  </section>
+
+  <section id="shop-import" class="band soft" aria-labelledby="import-title">
+    <div class="wrap">
+      <h2 id="import-title">From the AzureGreen file to the Sanctuary Shop</h2>
+      <p class="intro">Wix imports products from a CSV file with fixed columns and limits: names up to 80 characters, at most 15 images, 5,000 rows a file. This converter takes a supplier file, keeps every rule, and tells you in plain words what it changed and what it left out. It runs in your browser; the file goes nowhere.</p>
+      <div class="importer">
+        <div class="import-in">
+          <p><label for="file">Supplier file (.csv)</label><br><input type="file" id="file" accept=".csv,text/csv"></p>
+          <p><button type="button" id="use-sample" class="quiet">Use the sample file</button> <span class="hint">14 invented rows with the faults supplier files tend to have.</span></p>
+          <div id="mapping" class="mapping" hidden></div>
+          <div class="options" id="options" hidden>
+            <p><label for="opt-markup">Markup when the file has no retail price</label><br><input id="opt-markup" type="number" min="1" max="10" step="0.05" value="2"> <span class="hint">times wholesale</span></p>
+            <p><label for="opt-collection">Collection every product joins</label><br><input id="opt-collection" type="text" value="Apothecary" maxlength="40"></p>
+            <p><label for="opt-inventory">Stock</label><br><select id="opt-inventory"><option value="status">In stock or out of stock</option><option value="number">The supplier's quantity</option></select></p>
+            <p><button type="button" id="convert">Convert for Wix</button></p>
+          </div>
+        </div>
+        <div class="import-out" id="import-out" aria-live="polite">
+          <p class="empty">Choose a file or use the sample to see the conversion.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="phases" class="wrap" aria-labelledby="phases-title">
+    <h2 id="phases-title">How the build unfolds</h2>
+    <p class="intro">Your four phases, as you grouped them. Each ends with the rooms working and a page of the owner's guide for each.</p>
+    <ol class="phases" id="phase-list"></ol>
+  </section>
+
+  <section id="measured" class="band soft" aria-labelledby="measured-title">
+    <div class="wrap two">
+      <div>
+        <h2 id="measured-title">What I measured</h2>
+        <ul class="ticks" id="measured-list"></ul>
+      </div>
+      <div>
+        <h2 id="not-measured-title">What I did not measure</h2>
+        <ul class="open" id="not-measured-list"></ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Prepared by Santiago for Telu’an Veyar, November 2026. A plan to talk over, not a published site; it asks search engines not to index it.</p>
+    <p class="small">Type: IM Fell English and Alegreya, both under the SIL Open Font License.</p>
+  </div>
+</footer>
+</body>
+</html>
